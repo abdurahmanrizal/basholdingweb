@@ -1,0 +1,33 @@
+{
+  "company": "BAS Holding Capital Group",
+  "headOffice": {
+    "id": "JALAN RAYA KALIGAWE KM 4, Kota Semarang, Jawa Tengah, Indonesia",
+    "en": "JALAN RAYA KALIGAWE KM 4, Semarang City, Central Java, Indonesia"
+  },
+  "email": "hello@bascapital.co",
+  "phone": {
+    "label": "+62 21 5011 2345",
+    "href": "+622150112345"
+  },
+  "whatsapp": {
+    "label": "+62 812 3456 7890",
+    "number": "6281234567890"
+  },
+  "socialMedia": [
+    {
+      "platform": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/company/bas-holding-capital-group"
+    },
+    {
+      "platform": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/basholdingcapital"
+    },
+    {
+      "platform": "x",
+      "label": "X",
+      "url": "https://x.com/basholding"
+    }
+  ]
+}
