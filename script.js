@@ -14,9 +14,9 @@ let currentLanguage = localStorage.getItem("preferredLanguage") || "id";
 
 const translations = {
   id: {
-    pageTitle: "BAS Holding Capital Group | Holding Company & Strategic Investment",
+    pageTitle: "PT BAS (Barokah Anak Sultan) | Professional Business with Islamic Values",
     metaDescription:
-      "BAS Holding Capital Group adalah holding company modern yang membangun portofolio bisnis berkelanjutan di berbagai sektor strategis.",
+      "PT BAS (Barokah Anak Sultan) adalah perusahaan profesional di bawah naungan YBWSA yang mengintegrasikan unit usaha boarding house, daycare, laundry, civil engineering, trading, F&B, outsourcing, mobitron, dan advertising.",
     skipLink: "Lewati ke konten utama",
     navAria: "Navigasi utama",
     menuButton: "Buka menu",
@@ -24,86 +24,99 @@ const translations = {
     navAbout: "Tentang",
     navPortfolio: "Portofolio",
     navGroup: "Grup",
-    navStrategy: "Strategi",
+    navStrategy: "Visi & Misi",
     navContact: "Kontak",
-    heroEyebrow: "Holding company lintas sektor",
-    heroTitle: "Membangun nilai jangka panjang untuk bisnis yang siap bertumbuh.",
+    heroEyebrow: "Professional Business with Islamic Values",
+    heroTitle: "Building Business, Creating Barokah.",
     heroLead:
-      "BAS Holding Capital Group mengelola, memperkuat, dan menghubungkan perusahaan portofolio dengan tata kelola modern, modal strategis, dan eksekusi yang terukur.",
+      "PT BAS (Barokah Anak Sultan) mengintegrasikan berbagai lini usaha profesional di bawah naungan Yayasan Badan Wakaf Sultan Agung untuk menciptakan manfaat berkelanjutan bagi masyarakat, pendidikan, pemerintah, dan sektor industri.",
     heroPrimary: "Lihat Portofolio",
     heroSecondary: "Unit Perusahaan",
-    enterpriseValue: "Enterprise Value",
-    enterpriseCaption: "Rata-rata pertumbuhan nilai portofolio",
+    enterpriseValue: "Berdiri Sejak",
+    enterpriseCaption: "Di bawah naungan Yayasan Badan Wakaf Sultan Agung",
     strategicSectors: "Sektor Strategis",
     metricCompanies: "Unit usaha aktif",
-    metricSectors: "Sektor operasional",
+    metricSectors: "Tahun pendirian",
     metricExperience: "Pengalaman kolektif",
     metricNetwork: "Jejaring operasional",
     aboutEyebrow: "Tentang kami",
-    aboutTitle: "Partner pertumbuhan yang aktif, disiplin, dan berorientasi masa depan.",
+    aboutTitle: "Perusahaan profesional yang mengintegrasikan berbagai lini usaha produktif.",
     aboutBodyOne:
-      "Kami percaya holding company yang baik bukan hanya menyediakan modal, tetapi menyatukan visi, tata kelola, talenta, dan akses pasar. Setiap keputusan portofolio dirancang untuk menciptakan bisnis yang lebih tangguh dan relevan.",
+      "PT BAS (Barokah Anak Sultan) merupakan perusahaan yang didirikan pada tahun 2026 dan berada di bawah naungan Yayasan Badan Wakaf Sultan Agung (YBWSA). PT BAS hadir untuk mendukung pertumbuhan ekonomi berkelanjutan, memberikan pelayanan terbaik, serta menciptakan nilai manfaat bagi masyarakat, dunia pendidikan, pemerintah, dan sektor industri.",
     aboutBodyTwo:
-      "Pendekatan kami memadukan analisis investasi, keunggulan operasional, dan eksekusi transformasi agar perusahaan dalam ekosistem kami dapat bertumbuh secara sehat.",
+      "Berlandaskan nilai amanah, profesional, inovatif, dan berorientasi pada kebermanfaatan, PT BAS berkomitmen menjadi perusahaan yang mampu memberikan solusi terpadu melalui berbagai unit usaha yang saling terintegrasi.",
     portfolioEyebrow: "Portofolio",
-    portfolioTitle: "Fokus pada sektor operasional yang dekat dengan kebutuhan pasar harian.",
-    portfolioTradingTitle: "Perdagangan & Distribusi",
-    portfolioTradingBody:
-      "Penguatan rantai pasok, pengadaan barang, dan distribusi komersial untuk berbagai kebutuhan bisnis.",
-    portfolioCivilTitle: "Konstruksi & Infrastruktur Sipil",
-    portfolioCivilBody:
-      "Pelaksanaan pekerjaan sipil, renovasi, pemeliharaan aset, dan pengembangan fasilitas pendukung.",
-    portfolioFnbTitle: "Food & Beverage",
-    portfolioFnbBody:
-      "Pengembangan produk, outlet, dan pengalaman kuliner yang relevan untuk pasar konsumen.",
-    portfolioCateringTitle: "Katering Korporat & Event",
-    portfolioCateringBody:
-      "Penyediaan layanan makanan terkelola untuk perusahaan, acara, komunitas, dan kebutuhan operasional.",
-    portfolioBoardingTitle: "Properti Hunian Sewa",
+    portfolioTitle: "Fokus pada sektor usaha yang produktif, relevan, dan berdampak luas.",
+    portfolioBoardingTitle: "Residential & Student Housing",
     portfolioBoardingBody:
-      "Pengelolaan aset hunian sewa yang mengutamakan kenyamanan, keamanan, dan kualitas layanan penghuni.",
+      "Hunian boarding house yang nyaman, aman, dan mendukung aktivitas belajar mahasiswa maupun siswa.",
     portfolioDaycareTitle: "Layanan Keluarga & Rumah Tangga",
     portfolioDaycareBody:
-      "Layanan pendukung kebutuhan keluarga modern, termasuk perawatan anak dan laundry harian.",
+      "Layanan penitipan anak profesional dan laundry berkualitas untuk kebutuhan keluarga modern.",
+    portfolioCivilTitle: "Civil Engineering & Infrastructure",
+    portfolioCivilBody:
+      "Konstruksi, perencanaan, pengawasan, renovasi, dan pembangunan infrastruktur.",
+    portfolioTradingTitle: "Procurement & Facility Support",
+    portfolioTradingBody:
+      "Pengadaan barang dan jasa, maintenance AC, electrical, mechanical, general supplier, dan kebutuhan operasional.",
+    portfolioFnbTitle: "Institutional Food & Beverage",
+    portfolioFnbBody:
+      "Catering, coffee shop, kantin, snack box, dan exclusive lunch box untuk institusi maupun korporasi.",
+    portfolioOutsourcingTitle: "Workforce & Operational Services",
+    portfolioOutsourcingBody:
+      "Tenaga kerja profesional untuk cleaning service, office support, taman, security, parking management, dan pendukung operasional.",
+    portfolioMobitronTitle: "Mobile Digital Advertising",
+    portfolioMobitronBody:
+      "Media promosi digital bergerak dengan jangkauan luas, modern, dan efektif.",
     portfolioAdvertisingTitle: "Advertising & Brand Activation",
     portfolioAdvertisingBody:
-      "Solusi komunikasi pemasaran, media promosi, kampanye brand, dan aktivasi bisnis.",
+      "Branding, digital marketing, media promosi, desain kreatif, event branding, dan pengelolaan media komunikasi.",
     portfolioCta: "Lihat daftar unit perusahaan",
     subsidiariesEyebrow: "Unit perusahaan",
     subsidiariesTitle:
-      "Beberapa unit perusahaan yang saling memperkuat di bawah BAS Holding Capital.",
+      "Unit usaha PT BAS yang saling terintegrasi untuk memberi solusi bisnis berkualitas.",
     focusLabel: "Fokus",
     scopeLabel: "Cakupan",
+    unitBoardingBadge: "Boarding House",
+    unitBoardingTitle: "Boarding House",
+    unitBoardingBody:
+      "Hunian untuk mahasiswa dan siswa dengan fasilitas yang nyaman, aman, dan mendukung kegiatan belajar.",
+    unitDaycareBadge: "Daycare & Laundry",
+    unitDaycareTitle: "Daycare & Laundry",
+    unitDaycareBody:
+      "Layanan penitipan anak profesional serta jasa laundry berkualitas untuk kebutuhan harian.",
+    unitCivilBadge: "Civil Engineering",
+    unitCivilTitle: "Civil Engineering",
+    unitCivilBody:
+      "Jasa konstruksi, perencanaan, pengawasan, renovasi, hingga pembangunan infrastruktur.",
     unitTradingBadge: "Trading",
     unitTradingTitle: "Trading",
     unitTradingBody:
-      "Unit perdagangan yang mendukung distribusi produk, pengadaan barang, dan kebutuhan komersial lintas sektor.",
+      "Pengadaan barang dan jasa, maintenance service AC, electrical, mechanical, general supplier, serta kebutuhan operasional perusahaan.",
     unitTradingFocus: "Perdagangan umum",
-    unitCivilBadge: "Sipil",
-    unitCivilTitle: "Sipil",
-    unitCivilBody:
-      "Unit pekerjaan sipil untuk konstruksi, renovasi, pengembangan bangunan, dan pemeliharaan aset.",
     unitCivilFocus: "Konstruksi",
+    unitFnbBadge: "Food & Beverage",
+    unitFnbTitle: "Food & Beverage",
     unitFnbBody:
-      "Unit makanan dan minuman yang mengembangkan produk, outlet, dan pengalaman konsumsi harian.",
+      "Catering, coffee shop, kantin, snack box, hingga exclusive lunch box untuk kebutuhan institusi maupun korporasi.",
     unitCateringBadge: "Catering",
     unitCateringTitle: "Catering",
     unitCateringBody:
       "Unit layanan katering untuk kebutuhan acara, kantor, komunitas, dan operasional harian.",
     unitCateringFocus: "Meal service",
-    unitBoardingBadge: "Boarding House",
-    unitBoardingTitle: "Boarding House",
-    unitBoardingBody:
-      "Unit hunian sewa yang mengelola boarding house dengan standar kenyamanan, keamanan, dan layanan penghuni.",
     unitBoardingFocus: "Hunian sewa",
-    unitDaycareBadge: "Daycare & Laundry",
-    unitDaycareTitle: "Daycare & Laundry",
-    unitDaycareBody:
-      "Unit layanan keluarga dan rumah tangga yang menggabungkan daycare serta laundry untuk kebutuhan harian.",
+    unitOutsourcingBadge: "Outsourcing",
+    unitOutsourcingTitle: "Outsourcing Services",
+    unitOutsourcingBody:
+      "Tenaga kerja profesional seperti cleaning service, office boy/girl, petugas taman, security, parking management, dan pendukung operasional lainnya.",
+    unitMobitronBadge: "Mobitron",
+    unitMobitronTitle: "Mobitron",
+    unitMobitronBody:
+      "Media promosi digital bergerak yang memberikan solusi advertising modern dengan jangkauan luas dan efektif.",
     unitAdvertisingBadge: "Advertising",
     unitAdvertisingTitle: "Advertising",
     unitAdvertisingBody:
-      "Unit komunikasi pemasaran untuk kebutuhan branding, kampanye, media promosi, dan aktivasi bisnis.",
+      "Branding, digital marketing, media promosi, desain kreatif, event branding, hingga pengelolaan media komunikasi perusahaan.",
     unitAdvertisingFocus: "Brand campaign",
     scopeNational: "Nasional",
     scopeProject: "Proyek",
@@ -112,37 +125,55 @@ const translations = {
     scopeProperty: "Properti",
     scopeMarketing: "Marketing",
     partnershipCta: "Ajukan peluang kemitraan",
-    strategyEyebrow: "Strategi",
-    strategyTitle: "Cara kami menciptakan nilai.",
-    strategyOneTitle: "Investasi selektif",
-    strategyOneBody: "Memilih bisnis dengan fundamental sehat, pasar jelas, dan peluang scale-up.",
-    strategyTwoTitle: "Transformasi operasional",
-    strategyTwoBody:
-      "Menguatkan proses, struktur biaya, sistem data, dan kualitas kepemimpinan.",
-    strategyThreeTitle: "Sinergi ekosistem",
-    strategyThreeBody:
-      "Menghubungkan perusahaan portofolio agar saling membuka akses pasar dan sumber daya.",
+    strategyEyebrow: "Visi, Misi & Nilai",
+    strategyTitle: "Professional Business with Islamic Values.",
+    visionBody:
+      "Menjadi perusahaan nasional yang profesional, inovatif, dan terpercaya dalam mengembangkan berbagai unit usaha, serta menjadi pilar penguatan ekonomi di bawah naungan Yayasan Badan Wakaf Sultan Agung yang memberikan manfaat bagi umat, bangsa, dan negara.",
+    missionOne:
+      "Menyelenggarakan unit usaha profesional dengan mengutamakan kualitas layanan, integritas, dan kepuasan pelanggan.",
+    missionTwo:
+      "Mengembangkan bisnis inovatif, adaptif, dan berkelanjutan sesuai kebutuhan masyarakat dan teknologi.",
+    missionThree:
+      "Menyediakan produk dan jasa berkualitas pada bidang konstruksi, perdagangan, outsourcing, F&B, media promosi, dan layanan pendukung.",
+    missionFour: "Membangun SDM unggul, kompeten, berintegritas, dan berakhlak Islami.",
+    missionFive:
+      "Menerapkan tata kelola perusahaan yang profesional, transparan, akuntabel, dan berorientasi pada Good Corporate Governance.",
+    missionSix:
+      "Menjalin kemitraan strategis dengan pemerintah, pendidikan, dunia usaha, dan berbagai institusi.",
+    missionSeven:
+      "Mendukung kemandirian ekonomi di lingkungan Yayasan Badan Wakaf Sultan Agung.",
+    missionEight:
+      "Berkontribusi dalam penciptaan lapangan kerja, kesejahteraan masyarakat, dan pembangunan ekonomi nasional.",
+    valueBarokahTitle: "B - Barokah",
+    valueBarokahBody: "Menjalankan setiap usaha dengan niat ibadah, keberkahan, dan tanggung jawab.",
+    valueAmanahTitle: "A - Amanah",
+    valueAmanahBody:
+      "Menjunjung tinggi kepercayaan, kejujuran, dan profesionalisme dalam setiap layanan.",
+    valueSinergiTitle: "S - Sinergi",
+    valueSinergiBody:
+      "Membangun kolaborasi yang kuat untuk menciptakan pertumbuhan bersama dan pelayanan terbaik.",
+    tagline: '"Building Business, Creating Barokah."',
     contactEyebrow: "Mari terhubung",
     contactTitle: "Siap membahas peluang kemitraan berikutnya?",
     contactBody:
-      "Hubungi tim kami untuk investasi strategis, kemitraan portofolio, atau peluang pengembangan bisnis.",
-    whatsappAria: "Hubungi BAS Holding Capital Group melalui WhatsApp",
+      "Hubungi tim PT BAS untuk kemitraan strategis, layanan unit usaha, atau peluang pengembangan bisnis yang berkelanjutan.",
+    whatsappAria: "Hubungi PT BAS melalui WhatsApp",
     whatsappTooltip: "Chat WhatsApp",
     whatsappText:
-      "Halo BAS Holding Capital Group, saya ingin berdiskusi tentang peluang kemitraan.",
+      "Halo PT BAS, saya ingin berdiskusi tentang peluang kemitraan.",
     footerDescription:
-      "Holding company modern yang membangun nilai jangka panjang melalui portofolio bisnis strategis.",
+      "PT BAS mengembangkan unit usaha profesional berlandaskan amanah, sinergi, dan kebermanfaatan.",
     footerOffice: "Kantor pusat",
     footerAddress:
       "JALAN RAYA KALIGAWE KM 4, Kota Semarang, Jawa Tengah, Indonesia",
     footerSocial: "Media sosial",
-    footerRights: "© 2026 BAS Holding Capital Group. All rights reserved.",
+    footerRights: "© 2026 PT BAS (Barokah Anak Sultan). All rights reserved.",
     backToTop: "Kembali ke atas",
   },
   en: {
-    pageTitle: "BAS Holding Capital Group | Holding Company & Strategic Investment",
+    pageTitle: "PT BAS (Barokah Anak Sultan) | Professional Business with Islamic Values",
     metaDescription:
-      "BAS Holding Capital Capital Group is a modern holding company building sustainable business portfolios across strategic sectors.",
+      "PT BAS (Barokah Anak Sultan) is a professional company under YBWSA that integrates boarding house, daycare, laundry, civil engineering, trading, F&B, outsourcing, mobitron, and advertising business units.",
     skipLink: "Skip to main content",
     navAria: "Main navigation",
     menuButton: "Open menu",
@@ -150,86 +181,99 @@ const translations = {
     navAbout: "About",
     navPortfolio: "Portfolio",
     navGroup: "Group",
-    navStrategy: "Strategy",
+    navStrategy: "Vision & Mission",
     navContact: "Contact",
-    heroEyebrow: "Multi-sector holding company",
-    heroTitle: "Building long-term value for businesses ready to grow.",
+    heroEyebrow: "Professional Business with Islamic Values",
+    heroTitle: "Building Business, Creating Barokah.",
     heroLead:
-      "BAS Holding Capital Group manages, strengthens, and connects portfolio companies through modern governance, strategic capital, and measured execution.",
+      "PT BAS (Barokah Anak Sultan) integrates professional business lines under Yayasan Badan Wakaf Sultan Agung to create sustainable value for communities, education, government, and industry.",
     heroPrimary: "View Portfolio",
     heroSecondary: "Business Units",
-    enterpriseValue: "Enterprise Value",
-    enterpriseCaption: "Average portfolio value growth",
+    enterpriseValue: "Founded In",
+    enterpriseCaption: "Under Yayasan Badan Wakaf Sultan Agung",
     strategicSectors: "Strategic Sectors",
     metricCompanies: "Active business units",
-    metricSectors: "Operational sectors",
+    metricSectors: "Year established",
     metricExperience: "Collective experience",
     metricNetwork: "Operational network",
     aboutEyebrow: "About us",
-    aboutTitle: "An active, disciplined, and future-oriented growth partner.",
+    aboutTitle: "A professional company integrating productive business lines.",
     aboutBodyOne:
-      "We believe a strong holding company provides more than capital. It aligns vision, governance, talent, and market access. Every portfolio decision is designed to create more resilient and relevant businesses.",
+      "PT BAS (Barokah Anak Sultan) was established in 2026 under Yayasan Badan Wakaf Sultan Agung (YBWSA). PT BAS supports sustainable economic growth, delivers excellent service, and creates value for communities, education, government, and industry.",
     aboutBodyTwo:
-      "Our approach combines investment analysis, operational excellence, and transformation execution so companies in our ecosystem can grow sustainably.",
+      "Guided by trustworthiness, professionalism, innovation, and meaningful impact, PT BAS is committed to delivering integrated solutions through mutually connected business units.",
     portfolioEyebrow: "Portfolio",
-    portfolioTitle: "Focused on operational sectors close to everyday market needs.",
-    portfolioTradingTitle: "Trading & Distribution",
-    portfolioTradingBody:
-      "Strengthening supply chains, procurement, and commercial distribution for diverse business needs.",
-    portfolioCivilTitle: "Civil Construction & Infrastructure",
-    portfolioCivilBody:
-      "Civil works, renovation, asset maintenance, and development of supporting facilities.",
-    portfolioFnbTitle: "Food & Beverage",
-    portfolioFnbBody:
-      "Development of products, outlets, and culinary experiences relevant to consumer markets.",
-    portfolioCateringTitle: "Corporate & Event Catering",
-    portfolioCateringBody:
-      "Managed food services for companies, events, communities, and operational needs.",
-    portfolioBoardingTitle: "Rental Residential Property",
+    portfolioTitle: "Focused on productive, relevant, and broadly impactful business sectors.",
+    portfolioBoardingTitle: "Residential & Student Housing",
     portfolioBoardingBody:
-      "Rental housing asset management focused on comfort, safety, and resident service quality.",
+      "Comfortable and safe boarding houses that support learning activities for university and school students.",
     portfolioDaycareTitle: "Family & Household Services",
     portfolioDaycareBody:
-      "Support services for modern family needs, including childcare and daily laundry.",
+      "Professional childcare and quality laundry services for modern family needs.",
+    portfolioCivilTitle: "Civil Engineering & Infrastructure",
+    portfolioCivilBody:
+      "Construction, planning, supervision, renovation, and infrastructure development.",
+    portfolioTradingTitle: "Procurement & Facility Support",
+    portfolioTradingBody:
+      "Goods and services procurement, AC maintenance, electrical, mechanical, general supplier, and operational support.",
+    portfolioFnbTitle: "Institutional Food & Beverage",
+    portfolioFnbBody:
+      "Catering, coffee shop, canteen, snack box, and exclusive lunch box services for institutions and corporations.",
+    portfolioOutsourcingTitle: "Workforce & Operational Services",
+    portfolioOutsourcingBody:
+      "Professional workforce services for cleaning, office support, landscaping, security, parking management, and operations.",
+    portfolioMobitronTitle: "Mobile Digital Advertising",
+    portfolioMobitronBody:
+      "Mobile digital promotional media with broad, modern, and effective reach.",
     portfolioAdvertisingTitle: "Advertising & Brand Activation",
     portfolioAdvertisingBody:
-      "Marketing communications, promotional media, brand campaigns, and business activation.",
+      "Branding, digital marketing, promotional media, creative design, event branding, and corporate communication management.",
     portfolioCta: "View business units",
     subsidiariesEyebrow: "Business units",
     subsidiariesTitle:
-      "Several business units strengthening one another under BAS Holding Capital.",
+      "PT BAS business units are integrated to deliver quality business solutions.",
     focusLabel: "Focus",
     scopeLabel: "Scope",
+    unitBoardingBadge: "Boarding House",
+    unitBoardingTitle: "Boarding House",
+    unitBoardingBody:
+      "Housing for university and school students with comfortable, safe facilities that support learning activities.",
+    unitDaycareBadge: "Daycare & Laundry",
+    unitDaycareTitle: "Daycare & Laundry",
+    unitDaycareBody:
+      "Professional childcare and quality laundry services for daily needs.",
+    unitCivilBadge: "Civil Engineering",
+    unitCivilTitle: "Civil Engineering",
+    unitCivilBody:
+      "Construction, planning, supervision, renovation, and infrastructure development services.",
     unitTradingBadge: "Trading",
     unitTradingTitle: "Trading",
     unitTradingBody:
-      "A trading unit supporting product distribution, procurement, and cross-sector commercial needs.",
+      "Goods and services procurement, AC maintenance service, electrical, mechanical, general supplier, and company operational needs.",
     unitTradingFocus: "General trading",
-    unitCivilBadge: "Civil",
-    unitCivilTitle: "Civil",
-    unitCivilBody:
-      "A civil works unit for construction, renovation, building development, and asset maintenance.",
     unitCivilFocus: "Construction",
+    unitFnbBadge: "Food & Beverage",
+    unitFnbTitle: "Food & Beverage",
     unitFnbBody:
-      "A food and beverage unit developing products, outlets, and daily consumption experiences.",
+      "Catering, coffee shop, canteen, snack box, and exclusive lunch box services for institutions and corporations.",
     unitCateringBadge: "Catering",
     unitCateringTitle: "Catering",
     unitCateringBody:
       "A catering service unit for events, offices, communities, and daily operational needs.",
     unitCateringFocus: "Meal service",
-    unitBoardingBadge: "Boarding House",
-    unitBoardingTitle: "Boarding House",
-    unitBoardingBody:
-      "A rental housing unit managing boarding houses with comfort, safety, and resident service standards.",
     unitBoardingFocus: "Rental housing",
-    unitDaycareBadge: "Daycare & Laundry",
-    unitDaycareTitle: "Daycare & Laundry",
-    unitDaycareBody:
-      "A family and household service unit combining daycare and laundry for daily needs.",
+    unitOutsourcingBadge: "Outsourcing",
+    unitOutsourcingTitle: "Outsourcing Services",
+    unitOutsourcingBody:
+      "Professional workforce such as cleaning service, office boy/girl, gardeners, security, parking management, and other operational support.",
+    unitMobitronBadge: "Mobitron",
+    unitMobitronTitle: "Mobitron",
+    unitMobitronBody:
+      "Mobile digital promotional media delivering modern advertising solutions with broad and effective reach.",
     unitAdvertisingBadge: "Advertising",
     unitAdvertisingTitle: "Advertising",
     unitAdvertisingBody:
-      "A marketing communications unit for branding, campaigns, promotional media, and business activation.",
+      "Branding, digital marketing, promotional media, creative design, event branding, and corporate communication management.",
     unitAdvertisingFocus: "Brand campaign",
     scopeNational: "National",
     scopeProject: "Projects",
@@ -238,38 +282,57 @@ const translations = {
     scopeProperty: "Property",
     scopeMarketing: "Marketing",
     partnershipCta: "Submit partnership opportunity",
-    strategyEyebrow: "Strategy",
-    strategyTitle: "How we create value.",
-    strategyOneTitle: "Selective investment",
-    strategyOneBody:
-      "Choosing businesses with sound fundamentals, clear markets, and scale-up opportunities.",
-    strategyTwoTitle: "Operational transformation",
-    strategyTwoBody:
-      "Strengthening processes, cost structures, data systems, and leadership quality.",
-    strategyThreeTitle: "Ecosystem synergy",
-    strategyThreeBody:
-      "Connecting portfolio companies so they can unlock market access and shared resources.",
+    strategyEyebrow: "Vision, Mission & Values",
+    strategyTitle: "Professional Business with Islamic Values.",
+    visionBody:
+      "To become a professional, innovative, and trusted national company in developing various business units, and to become a pillar of economic strengthening under Yayasan Badan Wakaf Sultan Agung that benefits the community, nation, and country.",
+    missionOne:
+      "Operate professional business units by prioritizing service quality, integrity, and customer satisfaction.",
+    missionTwo:
+      "Develop innovative, adaptive, and sustainable businesses aligned with community needs and technological progress.",
+    missionThree:
+      "Provide high-quality products and services in construction, trading, outsourcing, food and beverage, promotional media, and supporting services.",
+    missionFour:
+      "Build excellent, competent, trustworthy human resources with Islamic character.",
+    missionFive:
+      "Apply professional, transparent, accountable corporate governance oriented toward Good Corporate Governance.",
+    missionSix:
+      "Build strategic partnerships with government, education, business, and institutions to create mutually beneficial synergy.",
+    missionSeven:
+      "Support economic independence within Yayasan Badan Wakaf Sultan Agung through productive and sustainable business units.",
+    missionEight:
+      "Contribute to job creation, community welfare, and national economic development.",
+    valueBarokahTitle: "B - Barokah",
+    valueBarokahBody:
+      "Running every business with worshipful intention, blessing, and responsibility.",
+    valueAmanahTitle: "A - Amanah",
+    valueAmanahBody:
+      "Upholding trust, honesty, and professionalism in every service.",
+    valueSinergiTitle: "S - Synergy",
+    valueSinergiBody:
+      "Building strong collaboration to create shared growth and excellent service.",
+    tagline: '"Building Business, Creating Barokah."',
     contactEyebrow: "Let’s connect",
     contactTitle: "Ready to discuss the next partnership opportunity?",
     contactBody:
-      "Contact our team for strategic investment, portfolio partnerships, or business development opportunities.",
-    whatsappAria: "Contact BAS Holding Capital Group via WhatsApp",
+      "Contact the PT BAS team for strategic partnerships, business unit services, or sustainable business development opportunities.",
+    whatsappAria: "Contact PT BAS via WhatsApp",
     whatsappTooltip: "Chat WhatsApp",
     whatsappText:
-      "Hello BAS Holding Capital Group, I would like to discuss a partnership opportunity.",
+      "Hello PT BAS, I would like to discuss a partnership opportunity.",
     footerDescription:
-      "A modern holding company building long-term value through strategic business portfolios.",
+      "PT BAS develops professional business units based on trust, synergy, and meaningful impact.",
     footerOffice: "Head office",
     footerAddress:
       "JALAN RAYA KALIGAWE KM 4, Semarang City, Central Java, Indonesia",
     footerSocial: "Social media",
-    footerRights: "© 2026 BAS Holding Capital Group. All rights reserved.",
+    footerRights: "© 2026 PT BAS (Barokah Anak Sultan). All rights reserved.",
     backToTop: "Back to top",
   },
 };
 
 const fallbackContactData = {
-  company: "BAS Holding Capital Group",
+  company: "PT BAS (Barokah Anak Sultan)",
   headOffice: {
     id: "JALAN RAYA KALIGAWE KM 4, Kota Semarang, Jawa Tengah, Indonesia",
     en: "JALAN RAYA KALIGAWE KM 4, Semarang City, Central Java, Indonesia",
