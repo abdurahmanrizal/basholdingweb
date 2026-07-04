@@ -9,8 +9,12 @@ const contactEmailLinks = document.querySelectorAll("[data-contact-email]");
 const contactPhone = document.querySelector("[data-contact-phone]");
 const contactWhatsapp = document.querySelector("[data-contact-whatsapp]");
 const contactSocials = document.querySelector("[data-contact-socials]");
+const carouselSlides = document.querySelectorAll("[data-carousel-slide]");
+const carouselDots = document.querySelectorAll("[data-carousel-dot]");
 let contactData = null;
 let currentLanguage = localStorage.getItem("preferredLanguage") || "id";
+let activeCarouselIndex = 0;
+let carouselTimer = null;
 
 const translations = {
   id: {
@@ -39,6 +43,19 @@ const translations = {
     metricSectors: "Tahun pendirian",
     metricExperience: "Pengalaman kolektif",
     metricNetwork: "Jejaring operasional",
+    homeFoundation: "Naungan kelembagaan",
+    homeOverviewEyebrow: "Holding Perusahaan",
+    homeOverviewTitle: "Satu ekosistem usaha untuk layanan yang lebih terintegrasi.",
+    homeOverviewBody:
+      "PT BAS hadir sebagai mitra profesional yang menghubungkan tata kelola, layanan operasional, dan unit usaha produktif dalam satu arah pertumbuhan yang berkelanjutan.",
+    homeCardAboutTitle: "Profil Perusahaan",
+    homeCardAboutBody: "Kenali dasar pendirian, komitmen, dan nilai profesional PT BAS.",
+    homeCardUnitsTitle: "Unit Usaha",
+    homeCardUnitsBody:
+      "Lihat unit usaha boarding house, civil engineering, trading, F&B, outsourcing, dan advertising.",
+    homeCardPartnerTitle: "Kemitraan Strategis",
+    homeCardPartnerBody:
+      "Diskusikan peluang kerja sama dengan tim PT BAS secara langsung.",
     aboutEyebrow: "Tentang kami",
     aboutTitle: "Perusahaan profesional yang mengintegrasikan berbagai lini usaha produktif.",
     aboutBodyOne:
@@ -196,6 +213,19 @@ const translations = {
     metricSectors: "Year established",
     metricExperience: "Collective experience",
     metricNetwork: "Operational network",
+    homeFoundation: "Institutional foundation",
+    homeOverviewEyebrow: "Corporate Holding",
+    homeOverviewTitle: "One business ecosystem for more integrated services.",
+    homeOverviewBody:
+      "PT BAS serves as a professional partner connecting governance, operational services, and productive business units in one sustainable growth direction.",
+    homeCardAboutTitle: "Company Profile",
+    homeCardAboutBody: "Explore PT BAS founding basis, commitment, and professional values.",
+    homeCardUnitsTitle: "Business Units",
+    homeCardUnitsBody:
+      "See boarding house, civil engineering, trading, F&B, outsourcing, and advertising units.",
+    homeCardPartnerTitle: "Strategic Partnership",
+    homeCardPartnerBody:
+      "Discuss collaboration opportunities directly with the PT BAS team.",
     aboutEyebrow: "About us",
     aboutTitle: "A professional company integrating productive business lines.",
     aboutBodyOne:
@@ -464,6 +494,40 @@ function renderContactData() {
   }
 }
 
+function setCarouselSlide(index) {
+  if (!carouselSlides.length) {
+    return;
+  }
+
+  activeCarouselIndex = (index + carouselSlides.length) % carouselSlides.length;
+
+  carouselSlides.forEach((slide, slideIndex) => {
+    const isActive = slideIndex === activeCarouselIndex;
+    slide.classList.toggle("opacity-100", isActive);
+    slide.classList.toggle("opacity-0", !isActive);
+  });
+
+  carouselDots.forEach((dot, dotIndex) => {
+    const isActive = dotIndex === activeCarouselIndex;
+    const indicator = dot.querySelector("[data-carousel-dot-indicator]");
+    indicator?.classList.toggle("w-8", isActive);
+    indicator?.classList.toggle("w-2.5", !isActive);
+    indicator?.classList.toggle("bg-white", isActive);
+    indicator?.classList.toggle("bg-white/50", !isActive);
+  });
+}
+
+function startCarousel() {
+  if (carouselSlides.length <= 1) {
+    return;
+  }
+
+  window.clearInterval(carouselTimer);
+  carouselTimer = window.setInterval(() => {
+    setCarouselSlide(activeCarouselIndex + 1);
+  }, 5200);
+}
+
 async function loadContactData() {
   try {
     const response = await fetch("data/contact.json");
@@ -481,6 +545,7 @@ async function loadContactData() {
 function setMenuOpen(isOpen) {
   navLinks?.classList.toggle("hidden", !isOpen);
   navLinks?.classList.toggle("flex", isOpen);
+  document.body.classList.toggle("overflow-hidden", isOpen && window.innerWidth < 1024);
   toggle.setAttribute("aria-expanded", String(isOpen));
   toggle.setAttribute(
     "aria-label",
@@ -522,7 +587,7 @@ document.addEventListener("keydown", (event) => {
 });
 
 window.addEventListener("resize", () => {
-  if (window.innerWidth >= 768) {
+  if (window.innerWidth >= 1024) {
     setMenuOpen(false);
   }
 });
@@ -530,6 +595,13 @@ window.addEventListener("resize", () => {
 languageButtons.forEach((button) => {
   button.addEventListener("click", () => {
     setLanguage(button.dataset.langOption);
+  });
+});
+
+carouselDots.forEach((dot, index) => {
+  dot.addEventListener("click", () => {
+    setCarouselSlide(index);
+    startCarousel();
   });
 });
 
@@ -557,6 +629,8 @@ function updateBackToTopVisibility() {
 window.addEventListener("scroll", updateBackToTopVisibility, { passive: true });
 window.addEventListener("resize", updateBackToTopVisibility);
 updateBackToTopVisibility();
+setCarouselSlide(0);
+startCarousel();
 
 setLanguage(currentLanguage);
 loadContactData();

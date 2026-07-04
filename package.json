@@ -1,0 +1,17 @@
+{
+  "name": "pt-bas-landing-page",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./dist/styles.css --minify",
+    "build:js": "terser ./script.js -c -m -o ./dist/script.min.js",
+    "build:prod": "node ./scripts/build-production.js",
+    "build": "npm run build:css && npm run build:js && npm run build:prod",
+    "dev": "npm run build && node ./scripts/dev-server.js",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./dist/styles.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17",
+    "terser": "5.43.1"
+  }
+}
